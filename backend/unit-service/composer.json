@@ -1,0 +1,28 @@
+{
+    "name": "amandajasmyne/unit-service",
+    "description": "Units microservice (native PHP)",
+    "type": "project",
+    "require": {
+        "vlucas/phpdotenv": "^5.6",
+        "bramus/router": "^1.6",
+        "illuminate/database": "^12.25"
+    },
+    "require-dev": {
+        "symfony/var-dumper": "^7.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Controllers\\": "src/controllers/",
+            "Models\\": "src/models/",
+            "Amandajasmyne\\UnitService\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "amandajasmynee",
+            "email": "amandajbp04@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "license": "MIT"
+}
